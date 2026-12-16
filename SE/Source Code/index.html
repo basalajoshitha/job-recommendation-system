@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Recommendation System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Job Recommendation System</h1><button id="logoutBtn" hidden>Logout</button></header>
+<main>
+  <p id="msg" role="status"></p>
+
+  <!-- Login / Register -->
+  <section id="authView">
+    <form id="loginForm" class="card">
+      <h2>Login</h2>
+      <input name="email" type="email" placeholder="Email" required>
+      <input name="password" type="password" placeholder="Password" required>
+      <button>Login</button>
+    </form>
+    <form id="registerForm" class="card">
+      <h2>Register</h2>
+      <input name="fullName" placeholder="Full name" required>
+      <input name="email" type="email" placeholder="Email" required>
+      <input name="password" type="password" placeholder="Password (min 8 chars)" minlength="8" required>
+      <select name="role"><option value="JOB_SEEKER">Job Seeker</option><option value="RECRUITER">Recruiter</option></select>
+      <input name="education" placeholder="Education (e.g. B.Tech CSE)">
+      <input name="experience" placeholder="Experience (e.g. Fresher)">
+      <input name="skills" placeholder="Skills, comma separated (Java, SQL, HTML)">
+      <button>Create account</button>
+    </form>
+  </section>
+
+  <!-- Dashboard -->
+  <section id="dashView" hidden>
+    <div class="card" id="postCard" hidden>
+      <h2>Post a job (recruiter)</h2>
+      <form id="postForm">
+        <input name="title" placeholder="Job title" required>
+        <input name="company" placeholder="Company" required>
+        <input name="location" placeholder="Location">
+        <input name="salary" placeholder="Salary">
+        <input name="requiredSkills" placeholder="Required skills (Java, SQL)" required>
+        <button>Post job</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Search jobs</h2>
+      <form id="searchForm" class="row">
+        <input name="q" placeholder="Keyword, company or skill">
+        <input name="location" placeholder="Location">
+        <button>Search</button>
+        <button type="button" id="recBtn">Recommend for me</button>
+      </form>
+    </div>
+    <div id="results"></div>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

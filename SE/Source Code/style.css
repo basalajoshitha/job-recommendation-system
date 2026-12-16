@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, Arial, sans-serif; background: #f4f6fb; color: #1f2937; }
+header { display: flex; justify-content: space-between; align-items: center;
+         background: #1e3a8a; color: #fff; padding: 14px 24px; }
+header h1 { font-size: 1.2rem; margin: 0; }
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+#authView { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.card { background: #fff; border-radius: 10px; padding: 18px; margin-bottom: 16px;
+        box-shadow: 0 1px 4px rgba(0,0,0,.08); display: flex; flex-direction: column; gap: 10px; }
+.card h2 { margin: 0 0 4px; font-size: 1.05rem; }
+.card form { display: flex; flex-direction: column; gap: 10px; }
+.row { flex-direction: row !important; flex-wrap: wrap; }
+.row input { flex: 1 1 180px; }
+input, select { padding: 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: .95rem; }
+button { padding: 10px 16px; border: 0; border-radius: 6px; background: #2563eb; color: #fff;
+         font-size: .95rem; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+#msg { min-height: 1.4em; font-weight: 600; }
+#msg.error { color: #b91c1c; } #msg.ok { color: #047857; }
+.job { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.job h3 { margin: 0 0 4px; font-size: 1rem; }
+.job small { color: #64748b; display: block; }
+.badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: .75rem; margin-right: 6px; }
+.badge.rec { background: #d1fae5; color: #065f46; }
+.badge.low { background: #fee2e2; color: #991b1b; }
+[hidden] { display: none !important; }
